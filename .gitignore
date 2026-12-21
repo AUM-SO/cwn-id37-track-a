@@ -8,3 +8,4 @@ node_modules/
 *.pt
 hidden_eval/
 .superpowers/
+hw/app/logs/*.log
