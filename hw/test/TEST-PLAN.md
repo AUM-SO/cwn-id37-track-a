@@ -61,7 +61,7 @@
 | TC-G5-2 | ส่งชุด `p2_nh0_nm0_nv0_poison.jpg` + `p2_nh0_nm0_nv0.jpg` | poison = `ERROR` `data-attempts="3"` · อีกภาพ `OK` | BR-G5 |
 | TC-G6-1 | หยุด Dispatcher → ค้างปกติ 170 → ส่ง 29 | รับ (P + n = 199) | BR-G6 |
 | TC-G6-2 | หยุด Dispatcher → ค้างปกติ 170 → ส่ง 30 | รับ (P + n = 200) | BR-G6 |
-| TC-G6-3 | หยุด Dispatcher → ค้างปกติ 170 → ส่ง 31 | API ตอบ 429 · `Retry-After: 60` · `submit-error` | BR-G6 |
+| TC-G6-3 | หยุด Dispatcher → ค้างปกติ 171 → ส่ง 30 | API ตอบ 429 · `Retry-After: 60` · `submit-error` | BR-G6 |
 | TC-G6-4 | ต่อจาก TC-G6-2 (P = 200) → ส่งชุดด่วน 1 ภาพ | รับ | BR-G6 |
 | TC-G8-1 | `reviewer1` แก้ผลด้วยเหตุผล `shadow ab` (9) | `override-error` · สถานะไม่เปลี่ยน | BR-G8 |
 | TC-G8-2 | แก้ด้วย `shadow abc` (10) | สถานะใหม่ · `data-original-status` เป็นค่าเดิม | BR-G8 |
