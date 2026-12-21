@@ -323,6 +323,51 @@ test('TC-G12-4 staff1 ไม่เห็นปุ่มแก้ผล', async (
   await expect(page.getByTestId('override-open')).toHaveCount(0);
 });
 
+
+// ---------------------------------------------------------------- G10 red line at 89.9 / 90.1 (added after PLAN-REVIEW R-02)
+async function submitOkAlert(page, ok, alert) {
+  await loginOk(page, 'staff1');
+  const files = [...many('p3_nh0_nm0_nv0_ok', ok), ...many('p5_nh1_nm0_nv0_al', alert)];
+  for (let i = 0; i < files.length; i += 30) expect((await submitApi(page, files.slice(i, i + 30))).status).toBe(201);
+  await waitFinal(page, files.length, 90000);
+}
+test('TC-G10-1 OK 62 + ALERT 7 → 89.9 แดง', async ({ page }) => {
+  await submitOkAlert(page, 62, 7);
+  const row = await reportRow(page);
+  await expect(row).toHaveAttribute('data-ok-rate', '89.9');
+  await expect(row).toHaveAttribute('data-alert', 'red');
+});
+test('TC-G10-2 OK 64 + ALERT 7 → 90.1 ไม่แดง', async ({ page }) => {
+  await submitOkAlert(page, 64, 7);
+  const row = await reportRow(page);
+  await expect(row).toHaveAttribute('data-ok-rate', '90.1');
+  await expect(row).toHaveAttribute('data-alert', 'none');
+});
+
+// ---------------------------------------------------------------- G8/G12 override rights (added after PLAN-REVIEW R-03)
+async function alertItemId(page) {
+  await loginOk(page, 'staff1');
+  await submitUi(page, [img('p5_nh1_nm0_nv0.jpg')]);
+  const rows = await waitFinal(page, 1);
+  return rows[0].id;
+}
+test('TC-G12-5 admin1 แก้ผลไม่ได้', async ({ page }) => {
+  const id = await alertItemId(page);
+  await page.context().clearCookies();
+  await loginOk(page, 'admin1');
+  const resp = await page.goto(`/results?override=${id}`);
+  expect(page.url().includes('/login') || resp.status() === 403).toBe(true);
+  await expect(page.getByTestId('override-dialog')).toHaveCount(0);
+});
+test('TC-G12-6 staff1 เปิดกล่องแก้ผลตรงไม่ได้ · สถานะไม่เปลี่ยน', async ({ page }) => {
+  const id = await alertItemId(page);
+  await page.goto(`/results?override=${id}`);
+  await expect(page.getByTestId('override-dialog')).toHaveCount(0);
+  await expect(page.getByTestId('override-submit')).toHaveCount(0);
+  const r = (await readRows(page))[0];
+  expect(r.status).toBe('ALERT');
+});
+
 // ---------------------------------------------------------------- load balancing · failover · stamp · big list
 async function upstreams(page) {
   await page.context().clearCookies();

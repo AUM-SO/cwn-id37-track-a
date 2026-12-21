@@ -1,0 +1,83 @@
+{
+ "run_id": "sitegate-d3-review",
+ "mode": "run",
+ "goal": "D3 · ตรวจไขว้ Test Plan ของ SiteGate",
+ "created": "2026-12-22T00:40:10+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "D3": {
+   "status": "ok",
+   "spec": "yolo2",
+   "kind": null,
+   "type": "task",
+   "pinned": true,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "D3",
+    "type": "task",
+    "account": "yolo2",
+    "difficulty": 3,
+    "cwd": "/workspace/id37a-d3",
+    "timeout": 1500,
+    "prompt": "คุณเป็นผู้ตรวจ Test Plan อิสระ (ไม่ได้เขียนแผนนี้) อ่าน /workspace/id37a-d3/TEST-PLAN.md เทียบกับ /workspace/id37a-d3/REQUIREMENTS.md, /workspace/id37a-d3/TEST-DATA.md และ /workspace/id37a-d3/PROBLEM-07-sitegate.md (หัวข้อ 5 และ 9) และ /workspace/id37a-d3/HOMEWORK-README.md (หัวข้อ กติกากลาง และ ข้อกำหนดของเว็บเพื่อการตรวจ หัวข้อย่อย 5 V1-V17) ห้ามเปิดไฟล์อื่นนอกโฟลเดอร์นี้ ตรวจว่า: (1) มี Test Case ขั้นต่ำ 18 ข้อของโจทย์ครบและค่าที่คาดถูก (2) ค่าขอบ 3 จุดของทุกกติกาที่มีตัวเลขครบและถูก (3) ทุก FR และ BR มี Test Case (4) Exit Criteria เป็นตัวเลขและวัดได้ (5) ครอบคลุม V1-V17 (6) ขั้นตอนทำซ้ำได้และไม่ขัดกันเอง เขียนผลลง /workspace/id37a-d3/PLAN-REVIEW-raw.md เป็นตาราง: รหัสข้อค้นพบ R-01.. · ความรุนแรง (สูง/กลาง/ต่ำ) · ตำแหน่งใน TEST-PLAN · ปัญหา · ข้อเสนอแก้ แล้วบรรทัดสุดท้ายสรุปจำนวนข้อแต่ละระดับ ตอบสั้นว่าเขียนไฟล์แล้วและมีกี่ข้อ",
+    "depends_on": [],
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "yolo2",
+   "started": "2026-12-22T00:40:25+07:00",
+   "account": "yolo2",
+   "model": "opus",
+   "effort": "high",
+   "value": "ผลการตรวจเขียนลง `/workspace/id37a-d3/PLAN-REVIEW-raw.md` แล้ว มีทั้งหมด **31 ข้อ**: สูง 3 · กลาง 16 · ต่ำ 12\n\nแผนผ่านในส่วนหลัก คือ Test Case ขั้นต่ำครบ 18 ข้อและค่าที่คาดถูกทุกข้อ ค่าขอบของ R1–R4, G1–G3, G6, G8, G9 ถูก และจำนวน 57 TC นับแล้วตรง\n\nข้อระดับสูง 3 ข้อ:\n- **R-01 แผนขัดกันเอง:** §1 สั่งให้ reset ก่อนทุก TC แต่ TC-G6-4, TC-G9-4 และ TC-G11-1 เขียนให้รันต่อจาก TC ก่อนหน้า ส่วน TC-G8-2…4 ไม่มีขั้นเตรียมรายการ หลัง reset จึงไม่มีรายการให้แก้\n- **R-02 ค่าขอบ G10 ไม่ครบ:** ไม่มีจุด 89.9 และ 90.1 ซึ่ง V13 ตรวจ ข้อเสนอคือใช้ OK 62 + ALERT 7 ได้ 89.9 และ OK 64 + ALERT 7 ได้ 90.1\n- **R-03 สิทธิ์ตาม V14 ไม่ครบ:** ไม่ได้ทดสอบว่า admin1 แก้ผลไม่ได้ และสิทธิ์แก้ผลของ staff1 ตรวจแค่ว่าไม่เห็นปุ่ม ไม่ได้ลองเรียก API ตรง\n\nข้อระดับกลางที่ควรดูก่อน:\n- V17 (`BUG_MODE=1`) และการเปิดระบบภายใน 600 วินาที (V1 / NFR-06) ไม่มี TC\n- TC-FO-1 ไม่ได้เปิด mock-ai-1 คืน TC ที่รันต่อจึงพัง\n- Exit Criteria ข้อ 3 ใช้คำว่า \"เว็บผิด\" โดยไม่นิยาม จึงวัดไม่ได้ และยอมให้ TC ของ V13–V16 ไม่ผ่านแล้วยังส่งมอบได้",
+   "error": "",
+   "out": "/workspace/.agent-team/sitegate-d3-review/out/D3.md",
+   "ended": "2026-12-22T00:45:02+07:00",
+   "duration_s": 277.1,
+   "review": null
+  }
+ },
+ "accounts": {
+  "yolo2": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 9.4s",
+   "role": "ลูกทีม",
+   "stopped": true,
+   "quota": {
+    "account": "yolo2",
+    "as_of": "2026-12-22T00:40:19+07:00",
+    "source": "/usage",
+    "session_pct": 77,
+    "session_resets": "Dec 22, 4:30am (Asia/Bangkok)",
+    "week_pct": 55,
+    "week_resets": "Dec 25, 7am (Asia/Bangkok)"
+   },
+   "stop_reason": "โควตา 84% ≥ เกณฑ์ 80%"
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [
+  {
+   "account": "yolo2",
+   "reason": "โควตา 84% ≥ เกณฑ์ 80%",
+   "ts": "2026-12-22T00:45:02+07:00",
+   "event": "worker_stop"
+  }
+ ],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "yolo2"
+ ]
+}

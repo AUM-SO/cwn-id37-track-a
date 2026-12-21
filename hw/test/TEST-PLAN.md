@@ -7,7 +7,7 @@
 - **ทดสอบ:** เว็บโหมดจำลอง (`AI_MODE=mock`) ทั้งหมดผ่านเบราว์เซอร์ด้วย Playwright · API ทดสอบ `/api/test/*` ใช้เตรียมสถานะเท่านั้น
 - **ไม่ทดสอบในแผนนี้:** คุณภาพโมเดลและความจุบน GPU (วัดในระยะ M และ C ด้วยสคริปต์ ดู `results/`)
 - **สภาพแวดล้อม:** `cd hw/app && cp .env.example .env && docker compose up -d --build` · Chromium · `baseURL=http://127.0.0.1:3430`
-- **ก่อนทุก Test Case:** `POST /api/test/reset` (header `X-Test-Key: hw-test-key`)
+- **ก่อนทุก Test Case:** `POST /api/test/reset` (header `X-Test-Key: hw-test-key`) · ทุก Test Case เตรียมข้อมูลของตัวเองหลัง reset ไม่พึ่งผลของข้ออื่น · หยุด/เปิด Dispatcher ด้วย `POST /api/test/dispatcher` body `{"paused": true|false}`
 - **หลักฐาน:** ทุก Test Case อัด GIF ไว้ที่ `hw/evidence/gif/TC-*.gif`
 
 ## 2. Test Case
@@ -62,26 +62,30 @@
 | TC-G6-1 | หยุด Dispatcher → ค้างปกติ 170 → ส่ง 29 | รับ (P + n = 199) | BR-G6 |
 | TC-G6-2 | หยุด Dispatcher → ค้างปกติ 170 → ส่ง 30 | รับ (P + n = 200) | BR-G6 |
 | TC-G6-3 | หยุด Dispatcher → ค้างปกติ 171 → ส่ง 30 | API ตอบ 429 · `Retry-After: 60` · `submit-error` | BR-G6 |
-| TC-G6-4 | ต่อจาก TC-G6-2 (P = 200) → ส่งชุดด่วน 1 ภาพ | รับ | BR-G6 |
-| TC-G8-1 | `reviewer1` แก้ผลด้วยเหตุผล `shadow ab` (9) | `override-error` · สถานะไม่เปลี่ยน | BR-G8 |
-| TC-G8-2 | แก้ด้วย `shadow abc` (10) | สถานะใหม่ · `data-original-status` เป็นค่าเดิม | BR-G8 |
-| TC-G8-3 | แก้ด้วย `shadow abcd` (11) | สถานะใหม่ | BR-G8 |
-| TC-G8-4 | แก้ด้วย `  shadow ab  ` (ช่องว่างหัวท้าย) | `override-error` | BR-G8 |
+| TC-G6-4 | หยุด Dispatcher → ค้างปกติ 170 → ส่งปกติ 30 (P = 200) → ส่งชุดด่วน 1 ภาพ | รับ | BR-G6 |
+| TC-G8-1 | `staff1` ส่ง `p5_nh1_nm0_nv0.jpg` (ALERT) → `reviewer1` แก้เป็น `OK` ด้วยเหตุผล `shadow ab` (9) | `override-error` · สถานะไม่เปลี่ยน | BR-G8 |
+| TC-G8-2 | เตรียมเหมือน TC-G8-1 · แก้ด้วย `shadow abc` (10) | `data-status="OK"` · `data-original-status` เป็นค่าเดิม | BR-G8 |
+| TC-G8-3 | เตรียมเหมือน TC-G8-1 · แก้ด้วย `shadow abcd` (11) | `data-status="OK"` · `data-original-status="ALERT"` | BR-G8 |
+| TC-G8-4 | เตรียมเหมือน TC-G8-1 · แก้ด้วย `  shadow ab  ` (ช่องว่างหัวท้าย) | `override-error` · สถานะยังเป็น `ALERT` | BR-G8 |
 | TC-G9-1 | U1 วันนี้: OK 9 + ALERT 1 | `data-ok-rate="90.0"` · `data-alert="none"` | BR-G9 · BR-G10 |
 | TC-G9-2 | U1 วันนี้: OK 8 + ALERT 1 | `data-ok-rate="88.9"` · `data-alert="red"` | BR-G9 · BR-G10 |
 | TC-G9-3 | U1 วันนี้: INVALID 2 อย่างเดียว | `data-ok-rate="NA"` · `data-n-invalid="2"` | BR-G9 |
-| TC-G9-4 | จาก TC-G9-2 แก้ ALERT เป็น OK | `data-ok-rate="100.0"` (ใช้สถานะหลังแก้) | BR-G9 · FR-09 |
-| TC-G11-1 | ดาวน์โหลด CSV หลัง TC-G9-1 | หัว `date,unit,total,ok,warn,alert,invalid,error,ok_rate` · ตัวเลขตรง `report-row` | BR-G11 |
+| TC-G9-4 | ส่ง OK 8 + ALERT 1 แล้ว `reviewer1` แก้ ALERT เป็น OK | `data-ok-rate="100.0"` (ใช้สถานะหลังแก้) | BR-G9 · FR-09 |
+| TC-G10-1 | U1 วันนี้: OK 62 + ALERT 7 (89.855) | `data-ok-rate="89.9"` · `data-alert="red"` | BR-G10 |
+| TC-G10-2 | U1 วันนี้: OK 64 + ALERT 7 (90.141) | `data-ok-rate="90.1"` · `data-alert="none"` | BR-G10 |
+| TC-G11-1 | ส่ง OK 9 + ALERT 1 แล้วดาวน์โหลด CSV | หัว `date,unit,total,ok,warn,alert,invalid,error,ok_rate` · ตัวเลขตรง `report-row` | BR-G11 |
 | TC-G12-1 | `staff2` เปิด `/results` หลัง `staff1` ส่ง 1 ภาพ | ไม่เห็นแถว `data-unit="U1"` | BR-G12 |
 | TC-G12-2 | `admin1` เปิด `/submit` และเรียก API ส่งงาน | ถูกพากลับ `/login` หรือ 403 | BR-G12 |
 | TC-G12-3 | `staff1` เปิด `/telemetry` | ถูกพากลับ `/login` หรือ 403 | BR-G12 |
 | TC-G12-4 | `staff1` ไม่เห็นปุ่ม `override-open` | ไม่มีปุ่ม | BR-G12 |
+| TC-G12-5 | `admin1` เปิด `/results?override=<id>` ของรายการ ALERT | ถูกพากลับ `/login` หรือ 403 · ไม่มีกล่องแก้ผล | BR-G12 · BR-G8 |
+| TC-G12-6 | `staff1` เปิด `/results?override=<id>` ตรง | ไม่มีกล่องแก้ผล · สถานะยังเป็น `ALERT` | BR-G12 · BR-G8 |
 | TC-LB-1 | ส่งชุด 30 ภาพ | `/telemetry` มี `upstream-row` 2 แถว `data-count` > 0 ทั้งคู่ · `nginx_access.log` มี upstream 2 ที่อยู่ | FR-05 · FR-11 |
 | TC-FO-1 | `docker compose stop mock-ai-1` → รอ 10 วินาที → ส่ง 20 ภาพ | ทั้ง 20 ไม่เป็น `ERROR` | NFR-05 |
 | TC-STAMP-1 | เปิดทุกหน้า | `build-stamp` แสดงป้ายเครื่อง · `mock` · commit · เวลา UTC | FR-12 |
 | TC-RES-1 | ส่ง 30 ภาพ 11 ชุด (330 แถว) | `/results` แสดง 330 แถวในหน้าเดียว ใหม่อยู่บน | FR-08 |
 
-รวม **57 Test Case**
+รวม **61 Test Case** (เพิ่ม TC-G10-1 · TC-G10-2 · TC-G12-5 · TC-G12-6 หลังการตรวจไขว้ ดู `PLAN-REVIEW.md`)
 
 ## 3. Traceability (FR · BR → Test Case)
 
@@ -94,7 +98,7 @@
 | FR-06 | TC-R1-1 … TC-R4-6 · TC-PRI-1 · TC-PRI-2 |
 | FR-07 | TC-G5-1 · TC-G5-2 |
 | FR-08 | TC-RES-1 · TC-G12-1 |
-| FR-09 | TC-G8-1…4 · TC-G9-4 |
+| FR-09 | TC-G8-1…4 · TC-G9-4 · TC-G12-5 · TC-G12-6 |
 | FR-10 | TC-G9-1…4 · TC-G11-1 |
 | FR-11 | TC-LB-1 · TC-G12-3 |
 | FR-12 | TC-STAMP-1 |
@@ -110,11 +114,11 @@
 | BR-G5 | TC-G5-1 · TC-G5-2 |
 | BR-G6 | TC-G6-1…4 |
 | BR-G7 | TC-PRI-1 · TC-PRI-2 |
-| BR-G8 | TC-G8-1…4 |
+| BR-G8 | TC-G8-1…4 · TC-G12-5 · TC-G12-6 |
 | BR-G9 | TC-G9-1…4 |
-| BR-G10 | TC-G9-1 · TC-G9-2 |
+| BR-G10 | TC-G10-1 (89.9) · TC-G9-1 (90.0) · TC-G10-2 (90.1) · TC-G9-2 |
 | BR-G11 | TC-G11-1 |
-| BR-G12 | TC-G12-1…4 · TC-AUTH-1 |
+| BR-G12 | TC-G12-1…6 · TC-AUTH-1 |
 | BR-R1 | TC-R1-1…3 |
 | BR-R2 | TC-R2-1…4 |
 | BR-R3 | TC-R3-1…3 |
@@ -122,7 +126,7 @@
 
 ## 4. Exit Criteria
 
-1. Test Case ที่ผ่าน ≥ **95%** (อย่างน้อย 55 จาก 57)
+1. Test Case ที่ผ่าน ≥ **95%** (อย่างน้อย 58 จาก 61) ในรอบเดียวที่ `BUG_MODE=0` ไม่ retry
 2. Test Case ขั้นต่ำของโจทย์ 18 ข้อ (หัวข้อ 2.1) ผ่าน **100%**
 3. ไม่มีข้อที่ไม่ผ่านและจัดเป็น "เว็บผิด" ที่เกี่ยวกับ R1–R4 หรือ G1–G8 (**0 ข้อ**)
 4. ทุก Test Case มี GIF ที่เปิดได้ **100%**
