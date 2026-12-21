@@ -1,0 +1,33 @@
+npm notice run sitegate-web@0.1.0 npx
+npm notice run 'next' dev -p 34871
+   ▲ Next.js 15.5.31
+   - Local:        http://localhost:34871
+   - Network:      http://172.18.0.1:34871
+
+ ✓ Starting...
+ ✓ Ready in 6.7s
+ ○ Compiling /api/health ...
+ ✓ Compiled /api/health in 2.1s (296 modules)
+ GET /api/health 200 in 2287ms
+ ○ Compiling /results ...
+ ✓ Compiled /results in 1530ms (563 modules)
+ GET /results 307 in 1900ms
+(node:22486) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /results 307 in 85ms
+ GET /results 200 in 567ms
+ GET /results 200 in 983ms
+ GET /results 200 in 1682ms
+ ⚠ Cross origin request detected from 127.0.0.1 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ POST /results?override=311 303 in 34ms
+ GET /results?override=311 200 in 1978ms
+ GET /results?override=311&error=REASON_TOO_SHORT&st=ALERT 200 in 1423ms
+ GET /results 200 in 1508ms
+ POST /results?override=311 303 in 55ms
+ GET /results?override=311 200 in 2004ms
+ GET /results 200 in 1666ms
+ POST /results?override=311 303 in 65ms
+ GET /results?override=311 200 in 2470ms
+ GET /results 200 in 1624ms
+[?25h
