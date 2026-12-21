@@ -1,0 +1,2401 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/e2e37a/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/workspace/e2e37a/playwright.config.js",
+    "rootDir": "/workspace/e2e37a",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/e2e37a/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/e2e37a",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/e2e37a/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/e2e37a",
+        "snapshotDir": "/workspace/e2e37a",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://host.docker.internal:3430",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "video": {
+            "mode": "on",
+            "size": {
+              "width": 960,
+              "height": 600
+            }
+          },
+          "trace": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0-alpha-1790635538000",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "sitegate.spec.js",
+      "file": "sitegate.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 p5_nh0_nm0_nv0.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2230,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:32:57.270Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R1-1-p5-nh0-nm0-nv0-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-f2d8f54640350c8e1ea2",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-2 p5_nh1_nm0_nv0.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2063,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:32:59.650Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R1-2-p5-nh1-nm0-nv0-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-cc21c73a9ca7b6f9d6cb",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R1-3 p5_nh2_nm0_nv0.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1865,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:01.733Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R1-3-p5-nh2-nm0-nv0-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-eca901b33eb676fde5e6",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-1 p5_nh0_nm0_nv0_b.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2156,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:03.617Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R2-1-p5-nh0-nm0-nv0-b-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-f31bed2d8d504e083670",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-2 p5_nh0_nm1_nv0.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1953,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:05.797Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R2-2-p5-nh0-nm1-nv0-jpg-→-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-811dc1ca05c2e3ad5f99",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-3 p5_nh0_nm2_nv0.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1796,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:07.768Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R2-3-p5-nh0-nm2-nv0-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-3e0d65a5448c29d4489b",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-4 p5_nh0_nm3_nv0.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1634,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:09.578Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R2-4-p5-nh0-nm3-nv0-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-22b2faa6b84a97354dc0",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-1 p4_nh0_nm0_nv1.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:11.225Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R3-1-p4-nh0-nm0-nv1-jpg-→-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-3e6eacb7b366b36b6783",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 p4_nh0_nm0_nv2.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1600,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:12.972Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R3-2-p4-nh0-nm0-nv2-jpg-→-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-61f0ffce41e2b6527bae",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-3 p4_nh0_nm0_nv3.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1663,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:14.588Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R3-3-p4-nh0-nm0-nv3-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-593ed73d0aa82b5c4f92",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-1 p0_nh0_nm0_nv0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1635,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:16.266Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-1-p0-nh0-nm0-nv0-jpg-→-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-667d5500eaffd5ca6a91",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-2 p1_nh0_nm0_nv0.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1599,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:17.916Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-2-p1-nh0-nm0-nv0-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-6306c5038659478cca34",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-3 p2_nh0_nm0_nv0.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1577,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:19.530Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-3-p2-nh0-nm0-nv0-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-70b72ada77837245b8c4",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-4 p15_nh0_nm0_nv0.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1570,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:21.121Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-4-p15-nh0-nm0-nv0-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-2bb3de14fa95c1246e70",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-5 p16_nh0_nm0_nv0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1754,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:22.705Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-5-p16-nh0-nm0-nv0-jpg-→-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-f159e00a1fc25545690f",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-R4-6 p17_nh0_nm0_nv0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2107,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:24.475Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-R4-6-p17-nh0-nm0-nv0-jpg-→-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-93c9d3aea367d544f699",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-1 p16_nh1_nm0_nv0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:26.597Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-PRI-1-p16-nh1-nm0-nv0-jpg-→-INVALID/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-e8cb4d85c51f2e48175c",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-MOCK-1 gate.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1652,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:28.441Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-MOCK-1-gate-jpg-→-OK/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-99430fec9a17d95e5193",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-PRI-2 p5_nh0_nm1_nv3.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1587,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:30.106Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-PRI-2-p5-nh0-nm1-nv3-jpg-→-ALERT/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-7f3568d405e8b1973999",
+          "file": "sitegate.spec.js",
+          "line": 32,
+          "column": 3
+        },
+        {
+          "title": "TC-AUTH-1 ล็อกอินครบ 4 บัญชี",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1261,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:31.705Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-AUTH-1-ล็อกอินครบ-4-บัญชี/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-eeac725d2e687e043eaa",
+          "file": "sitegate.spec.js",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "TC-AUTH-2 รหัสผิดเข้าไม่ได้",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 537,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:32.982Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-AUTH-2-รหัสผิดเข้าไม่ได้/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-b5fda3bd184da6d7476f",
+          "file": "sitegate.spec.js",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "TC-HEALTH-1 /api/health",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 425,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:33.534Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-HEALTH-1-api-health/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-073b9b75054d5d250ffd",
+          "file": "sitegate.spec.js",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "TC-G1-1 ชุดปกติ 29 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2770,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:33.974Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G1-1-ชุดปกติ-29-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-26db48300039b5031812",
+          "file": "sitegate.spec.js",
+          "line": 61,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-2 ชุดปกติ 30 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2691,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:36.758Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G1-2-ชุดปกติ-30-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-1d8e20e85230aeb861d8",
+          "file": "sitegate.spec.js",
+          "line": 61,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-3 ชุดปกติ 31 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 699,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:39.465Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G1-3-ชุดปกติ-31-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-6ad115e6faff94874f70",
+          "file": "sitegate.spec.js",
+          "line": 61,
+          "column": 3
+        },
+        {
+          "title": "TC-G1-4 ไม่เลือกไฟล์",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 689,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:40.176Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G1-4-ไม่เลือกไฟล์/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-1b842c0dab186e7cef87",
+          "file": "sitegate.spec.js",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-1 ภาพ 5242879 ไบต์ → รับ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3210,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:40.878Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G2-1-ภาพ-5242879-ไบต์-→-รับ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-7662fe3b116feb305e68",
+          "file": "sitegate.spec.js",
+          "line": 90,
+          "column": 3
+        },
+        {
+          "title": "TC-G2-2 ภาพ 5242880 ไบต์ → รับ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3015,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:44.099Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G2-2-ภาพ-5242880-ไบต์-→-รับ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-3d7fd5415dbad9285f1a",
+          "file": "sitegate.spec.js",
+          "line": 90,
+          "column": 3
+        },
+        {
+          "title": "TC-G2-3 มีภาพ 5,242,881 ไบต์ในชุด → ปฏิเสธทั้งชุด",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2092,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:47.130Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G2-3-มีภาพ-5-242-881-ไบต์ในชุด-→-ปฏิเสธทั้งชุด/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-69ea2edffca559a635a9",
+          "file": "sitegate.spec.js",
+          "line": 97,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-4 มีไฟล์ .gif ในชุด → ปฏิเสธทั้งชุด",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 762,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:49.241Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G2-4-มีไฟล์-gif-ในชุด-→-ปฏิเสธทั้งชุด/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-a77add2615a4d52bf49d",
+          "file": "sitegate.spec.js",
+          "line": 105,
+          "column": 1
+        },
+        {
+          "title": "TC-G3-1 ชุดด่วน 4 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1803,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:50.017Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G3-1-ชุดด่วน-4-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-d3bf42af1470cf016251",
+          "file": "sitegate.spec.js",
+          "line": 117,
+          "column": 3
+        },
+        {
+          "title": "TC-G3-2 ชุดด่วน 5 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1639,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:51.835Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G3-2-ชุดด่วน-5-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-9a6f2782a7a938be5ffe",
+          "file": "sitegate.spec.js",
+          "line": 117,
+          "column": 3
+        },
+        {
+          "title": "TC-G3-3 ชุดด่วน 6 ภาพ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 762,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:53.484Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G3-3-ชุดด่วน-6-ภาพ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-022397dfe8c9456cec86",
+          "file": "sitegate.spec.js",
+          "line": 117,
+          "column": 3
+        },
+        {
+          "title": "TC-G4-1 ลำดับด่วน 4 : 1 ด้วย data-seq",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2335,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:54.258Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G4-1-ลำดับด่วน-4-1-ด้วย-data-seq/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-ef5123bf8cca47f67fb8",
+          "file": "sitegate.spec.js",
+          "line": 134,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-1 fail2 → OK หลังลอง 3 ครั้ง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:56.609Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G5-1-fail2-→-OK-หลังลอง-3-ครั้ง/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-37d6e42bce7c8970e956",
+          "file": "sitegate.spec.js",
+          "line": 153,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 poison → ERROR · รายการอื่นในชุดได้ผล",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1664,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:33:58.339Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G5-2-poison-→-ERROR-·-รายการอื่นในชุดได้ผล/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-54fd8c42babf9dcf5b2b",
+          "file": "sitegate.spec.js",
+          "line": 160,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-1 ค้าง 170 แล้วส่ง 29 (P+n = 199)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1497,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:00.016Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G6-1-ค้าง-170-แล้วส่ง-29-P-n-199-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-bd6fcfcb31f081e0d4e6",
+          "file": "sitegate.spec.js",
+          "line": 176,
+          "column": 3
+        },
+        {
+          "title": "TC-G6-2 ค้าง 170 แล้วส่ง 30 (P+n = 200)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1416,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:01.526Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G6-2-ค้าง-170-แล้วส่ง-30-P-n-200-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-6da5e59c9f55a341a8a4",
+          "file": "sitegate.spec.js",
+          "line": 176,
+          "column": 3
+        },
+        {
+          "title": "TC-G6-3 ค้าง 171 แล้วส่ง 30 (P+n = 201)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1270,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:02.958Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G6-3-ค้าง-171-แล้วส่ง-30-P-n-201-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-b9884d7a62c5accadc4b",
+          "file": "sitegate.spec.js",
+          "line": 176,
+          "column": 3
+        },
+        {
+          "title": "TC-G6-4 คิวปกติเต็ม 200 ชุดด่วนยังรับ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1656,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:04.242Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G6-4-คิวปกติเต็ม-200-ชุดด่วนยังรับ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-ba32c75e63980a4d4e4d",
+          "file": "sitegate.spec.js",
+          "line": 189,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-1 เหตุผล 9 ตัวอักษร → ปฏิเสธ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3013,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:05.915Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G8-1-เหตุผล-9-ตัวอักษร-→-ปฏิเสธ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-02cd6d7f7e54787b79f1",
+          "file": "sitegate.spec.js",
+          "line": 214,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-2 เหตุผล 10 ตัวอักษร → รับ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2725,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:08.945Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G8-2-เหตุผล-10-ตัวอักษร-→-รับ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-cc78284d7b43bcb7d1c7",
+          "file": "sitegate.spec.js",
+          "line": 222,
+          "column": 3
+        },
+        {
+          "title": "TC-G8-3 เหตุผล 11 ตัวอักษร → รับ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2663,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:11.685Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G8-3-เหตุผล-11-ตัวอักษร-→-รับ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-df3deae837f0ec9ecc68",
+          "file": "sitegate.spec.js",
+          "line": 222,
+          "column": 3
+        },
+        {
+          "title": "TC-G8-4 เหตุผลมีช่องว่างหัวท้าย (9 ตัวหลังตัด) → ปฏิเสธ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2534,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:14.363Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G8-4-เหตุผลมีช-f137e-วท้าย-9-ตัวหลังตัด-→-ปฏิเสธ/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-feb78e1a4db3a22072e8",
+          "file": "sitegate.spec.js",
+          "line": 231,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-1 OK 9 + ALERT 1 → 90.0 ไม่แดง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:16.910Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G9-1-OK-9-ALERT-1-→-90-0-ไม่แดง/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-934b14afa74afdfd16d0",
+          "file": "sitegate.spec.js",
+          "line": 252,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-2 OK 8 + ALERT 1 → 88.9 แดง",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1970,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:19.025Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G9-2-OK-8-ALERT-1-→-88-9-แดง/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-d3a5fe7223e6d1656890",
+          "file": "sitegate.spec.js",
+          "line": 258,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-3 INVALID อย่างเดียว → NA",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1853,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:21.008Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G9-3-INVALID-อย่างเดียว-→-NA/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-fb3127d7fb3f3f64ad38",
+          "file": "sitegate.spec.js",
+          "line": 264,
+          "column": 1
+        },
+        {
+          "title": "TC-G9-4 แก้ ALERT เป็น OK แล้วอัตราเปลี่ยน",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2900,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:22.874Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G9-4-แก้-ALERT-เป็น-OK-แล้วอัตราเปลี่ยน/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-d2aa24200afeba35648b",
+          "file": "sitegate.spec.js",
+          "line": 270,
+          "column": 1
+        },
+        {
+          "title": "TC-G11-1 CSV ตรงกับ report-row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2098,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:25.788Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G11-1-CSV-ตรงกับ-report-row/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-930ee722055417a11ee8",
+          "file": "sitegate.spec.js",
+          "line": 284,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-1 staff2 ไม่เห็นรายการของ U1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1046,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:27.903Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G12-1-staff2-ไม่เห็นรายการของ-U1/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-852ceaf8969b32c36865",
+          "file": "sitegate.spec.js",
+          "line": 299,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-2 admin1 ส่งงานไม่ได้",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 647,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:28.965Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G12-2-admin1-ส่งงานไม่ได้/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-feef87fba2ad373582b9",
+          "file": "sitegate.spec.js",
+          "line": 307,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-3 staff1 เปิด /telemetry ไม่ได้",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 645,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:29.626Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G12-3-staff1-เปิด-telemetry-ไม่ได้/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-a1229f21c0c5fdd92870",
+          "file": "sitegate.spec.js",
+          "line": 314,
+          "column": 1
+        },
+        {
+          "title": "TC-G12-4 staff1 ไม่เห็นปุ่มแก้ผล",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1688,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:30.285Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-G12-4-staff1-ไม่เห็นปุ่มแก้ผล/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-7a394571dba75f4a2dd3",
+          "file": "sitegate.spec.js",
+          "line": 319,
+          "column": 1
+        },
+        {
+          "title": "TC-LB-1 ชุด 30 ภาพกระจาย 2 upstream",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2767,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:31.989Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-LB-1-ชุด-30-ภาพกระจาย-2-upstream/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-4ac1dad9a01fe3f583e9",
+          "file": "sitegate.spec.js",
+          "line": 333,
+          "column": 1
+        },
+        {
+          "title": "TC-FO-1 หยุด mock-ai-1 แล้ว 20 ภาพไม่เป็น ERROR",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12922,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:34.771Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-FO-1-หยุด-mock-ai-1-แล้ว-20-ภาพไม่เป็น-ERROR/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-85d6200c86c90940e967",
+          "file": "sitegate.spec.js",
+          "line": 341,
+          "column": 1
+        },
+        {
+          "title": "TC-STAMP-1 build-stamp ทุกหน้า",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1729,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:47.709Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-STAMP-1-build-stamp-ทุกหน้า/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-7c76bc0ce59a2ead65a6",
+          "file": "sitegate.spec.js",
+          "line": 353,
+          "column": 1
+        },
+        {
+          "title": "TC-RES-1 /results แสดง 330 แถวในหน้าเดียว ใหม่อยู่บน",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23151,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-21T17:34:49.457Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/e2e37a/test-output/sitegate-TC-RES-1-results-แสดง-330-แถวในหน้าเดียว-ใหม่อยู่บน/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0be181e76f4233ff4ce8-37a6796039ad28402634",
+          "file": "sitegate.spec.js",
+          "line": 369,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T17:32:56.522Z",
+    "duration": 136180.286,
+    "expected": 57,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
