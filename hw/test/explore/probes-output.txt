@@ -1,0 +1,15 @@
+CH-1a ชื่อไฟล์นามสกุลตัวใหญ่ .JPG | EXPECTED: รับ (นามสกุลไม่สนตัวพิมพ์) | FOUND: HTTP 201
+CH-1b ไฟล์ .jpg ที่ไส้เป็น PNG | EXPECTED: รับหรือปฏิเสธอย่างมีเหตุผล (ไม่ 500) | FOUND: HTTP 201 
+CH-1c ไฟล์ 0 ไบต์ | EXPECTED: ปฏิเสธทั้งชุด 400 | FOUND: HTTP 400
+CH-1d ชุดด่วน 6 ภาพ | EXPECTED: 400 พร้อมข้อความ | FOUND: HTTP 400 "ชุดด่วนส่งได้ไม่เกิน 5 ภาพ"
+CH-1e ชื่อไฟล์ภาษาไทย | EXPECTED: รับและแสดงชื่อเดิมใน data-item | FOUND: HTTP 201 · data-item="ภาพประตู.jpg"
+CH-2a ด่วนล้วน 8 รายการ ไม่มีปกติรอ | EXPECTED: ด่วนติดกันได้ไม่จำกัด data-seq 1..8 | FOUND: seq=1,2,3,4,5,6,7,8
+CH-2b fail2 ในชุดด่วน | EXPECTED: OK attempts=3 | FOUND: OK attempts=3
+CH-3a รายงานก่อนแก้ (OK 1 · ALERT 1) | EXPECTED: ok-rate 50.0 | FOUND: ok-rate 50.0
+CH-3b CSV วันนี้ | EXPECTED: มี U1 และ U2 ตรงหน้าเว็บ | FOUND: 2026-12-22,U1,2,1,0,1,0,0,50.0 / 2026-12-22,U2,0,0,0,0,0,0,NA
+CH-4a staff1 ดาวน์โหลด CSV ตรง | EXPECTED: ถูกปฏิเสธ (401/403/redirect) | FOUND: HTTP 403
+CH-4b admin1 เปิด /results | EXPECTED: redirect /login หรือ 403 | FOUND: HTTP 307 /login?error=forbidden
+CH-4c test API ไม่มี key | EXPECTED: 403 | FOUND: HTTP 403
+CH-4d ส่งงานโดยไม่ล็อกอิน | EXPECTED: 401 | FOUND: HTTP 401
+CH-5a หยุด mock-ai-1 แล้วส่ง 10 | EXPECTED: ไม่มี ERROR | FOUND: 0 ERROR · attempts max 1
+CH-5b telemetry ระหว่างหยุด | EXPECTED: upstream ที่หยุดเป็น down | FOUND: 172.23.0.3:8201=down · 172.23.0.4:8101=up
