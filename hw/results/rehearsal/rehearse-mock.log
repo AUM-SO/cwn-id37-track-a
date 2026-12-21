@@ -1,0 +1,71 @@
+fixtures 20
+WARNING: url http://nginx:8080/v1/detect is not http://127.0.0.1:8080/v1/detect: not a graded run
+[eval baseline] 1/20 errors=0[eval baseline] 2/20 errors=0[eval baseline] 3/20 errors=0[eval baseline] 4/20 errors=0[eval baseline] 5/20 errors=0[eval baseline] 6/20 errors=0[eval baseline] 7/20 errors=0[eval baseline] 8/20 errors=0[eval baseline] 9/20 errors=0[eval baseline] 10/20 errors=0[eval baseline] 11/20 errors=0[eval baseline] 12/20 errors=0[eval baseline] 13/20 errors=0[eval baseline] 14/20 errors=0[eval baseline] 15/20 errors=0[eval baseline] 16/20 errors=0[eval baseline] 17/20 errors=0[eval baseline] 18/20 errors=0[eval baseline] 19/20 errors=0[eval baseline] 20/20 errors=0
+{"out": "/tmp/hwr/results/quality/baseline_predictions.jsonl", "model": "baseline", "items": 20, "errors": 0, "per_upstream": {"172.23.0.3:8201": 10, "172.23.0.4:8101": 10}}
+WARNING: url http://nginx:8080/v1/detect is not http://127.0.0.1:8080/v1/detect: not a graded run
+[eval trained] 1/20 errors=0[eval trained] 2/20 errors=0[eval trained] 3/20 errors=0[eval trained] 4/20 errors=0[eval trained] 5/20 errors=0[eval trained] 6/20 errors=0[eval trained] 7/20 errors=0[eval trained] 8/20 errors=0[eval trained] 9/20 errors=0[eval trained] 10/20 errors=0[eval trained] 11/20 errors=0[eval trained] 12/20 errors=0[eval trained] 13/20 errors=0[eval trained] 14/20 errors=0[eval trained] 15/20 errors=0[eval trained] 16/20 errors=0[eval trained] 17/20 errors=0[eval trained] 18/20 errors=0[eval trained] 19/20 errors=0[eval trained] 20/20 errors=0
+{"out": "/tmp/hwr/results/quality/predictions.jsonl", "model": "trained", "items": 20, "errors": 0, "per_upstream": {"172.23.0.3:8201": 13, "172.23.0.4:8101": 7}}
+WARNING: levels / durations / timeout / url differ from the fixed protocol: not a graded run
+[loadgen 2026-12-21T17:42:26.761Z] c3: 20 items in ORDER (first p4_nh0_nm0_nv3_r07) · levels [1, 2] · warm-up 10s + measure 60s · SLO p95 <= 500 ms and errors < 1% · -> /tmp/hwr/results/serving/loadgen_raw.jsonl
+[loadgen 2026-12-21T17:42:26.761Z] level n=1 run=1 start 2026-12-21T17:42:26.961Z
+[loadgen 2026-12-21T17:43:37.075Z] level n=1 run=1: counted=294 errors=0 (0.0%) p95=204 ms rps=4.9 upstreams=2 -> PASS
+[loadgen 2026-12-21T17:43:37.076Z] level n=2 run=1 start 2026-12-21T17:43:37.276Z
+[loadgen 2026-12-21T17:44:47.379Z] level n=2 run=1: counted=590 errors=0 (0.0%) p95=205 ms rps=9.833 upstreams=2 -> PASS
+[loadgen 2026-12-21T17:44:47.379Z] c3: capacity = 2 · levels run: [1, 2]
+{"config": "c3", "capacity": 2, "levels": [{"n": 1, "run": 1, "requests": 294, "ok": 294, "errors": 0, "error_rate_pct": 0.0, "p95_ms": 204, "throughput_rps": 4.9, "pass": true}, {"n": 2, "run": 1, "requests": 590, "ok": 590, "errors": 0, "error_rate_pct": 0.0, "p95_ms": 205, "throughput_rps": 9.833, "pass": true}]}
+c1: capacity=0 levels=
+c2: capacity=0 levels=
+c3: capacity=2 levels=1:P 2:P
+-> /tmp/hwr/results/serving/summary.json
+    20 /tmp/hwr/results/quality/baseline_predictions.jsonl
+    20 /tmp/hwr/results/quality/predictions.jsonl
+  1032 /tmp/hwr/results/serving/loadgen_raw.jsonl
+  1072 total
+{"tag":"hw-37a-qc99yz","id":"p4_nh0_nm0_nv3_r07","model":"trained","request_id":"fdef3e4dce147f02afbd065ec6a7c4de","x_upstream":"172.23.0.4:8101","t_send":"2026-12-21T17:42:25.658Z","t_recv":"2026-12-21T17:42:25.866Z","status":200,"raw":{"boxes":[{"cls":"Person","conf":0.9,"xyxy":[10,20,100,140]},{"cls":"Person","conf":0.82,"xyxy":[47,73,137,193]},{"cls":"Person","conf":0.74,"xyxy":[84,126,174,246]},{"cls":"Person","conf":0.66,"xyxy":[121,179,211,299]},{"cls":"NO-Safety Vest","conf":0.58,"xyxy":[158,232,248,352]},{"cls":"NO-Safety Vest","conf":0.9,"xyxy":[195,285,285,405]},{"cls":"NO-Safety Ve
+{
+  "slo": {
+    "p95_latency_ms": 500,
+    "error_rate_pct_lt": 1,
+    "percentile": "nearest-rank",
+    "warmup_s": 10,
+    "measure_s": 60
+  },
+  "tag": "hw-37a-qc99yz",
+  "c1": {
+    "capacity": 0,
+    "levels": []
+  },
+  "c2": {
+    "capacity": 0,
+    "levels": []
+  },
+  "c3": {
+    "capacity": 2,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-21T17:42:26.961Z",
+        "requests": 294,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 204,
+        "throughput_rps": 4.9,
+        "pass": true,
+        "sent_total": 344
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-21T17:43:37.276Z",
+        "requests": 590,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 205,
+        "throughput_rps": 9.833,
+        "pass": true,
+        "sent_total": 688
+      }
+    ]
+  },
+  "fai
