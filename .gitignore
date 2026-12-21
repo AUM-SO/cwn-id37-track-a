@@ -7,3 +7,4 @@ node_modules/
 **/.auth/
 *.pt
 hidden_eval/
+.superpowers/
