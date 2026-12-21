@@ -2,7 +2,7 @@
 
 อ้างอิง: `REQUIREMENTS.md` · README การบ้าน หัวข้อ "ระบบที่ต้องสร้าง" · "การวัด Serving" · "รูปแบบล็อก NGINX" · "schema ของ predictions.jsonl" · "ข้อกำหนดของเว็บเพื่อการตรวจ"
 
-ป้ายเครื่อง (`STUDENT_TAG`) ของข้อนี้เขียนเป็น `hw-37a-<nonce6>` ในเอกสาร · ค่าจริงอยู่ใน `.env` และ `train-config.json`
+ป้ายเครื่อง (`STUDENT_TAG`) ของข้อนี้คือ `hw-37a-qc99yz` (nonce แทร็ก A `qc99yzf6zhdq` · SEED `3855649255`)
 
 ## 1. Architecture (Mermaid 1/4)
 
@@ -184,7 +184,7 @@ upstream ai { least_conn;
   server 127.0.0.1:8101 max_fails=1 fail_timeout=10s; # … 8104
   server 127.0.0.1:8201 max_fails=1 fail_timeout=10s; # … 8204
 }
-log_format hw '$request_id|$msec|$upstream_addr|$upstream_response_time|$request_time|$status|$request_method|$uri|hw-37a-<nonce6>';
+log_format hw '$request_id|$msec|$upstream_addr|$upstream_response_time|$request_time|$status|$request_method|$uri|hw-37a-qc99yz';
 proxy_next_upstream error timeout non_idempotent;
 client_max_body_size 32m;
 add_header X-Request-Id $request_id always;
@@ -211,7 +211,7 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-`GET http://127.0.0.1:3430/api/health` → 200 `{"status":"ok"}` ภายใน 600 วินาที · `.env.example`: `AI_MODE=mock` · `ENABLE_TEST_API=1` · `TEST_KEY=hw-test-key` · `BUG_MODE=0` · `MOCK_DELAY_MS=200` · `STUDENT_TAG=hw-37a-<nonce6>` · service: `web` `db` `nginx` `mock-ai-0` `mock-ai-1` · ล็อก NGINX ที่ `hw/app/logs/nginx_access.log` · ชุด 30 รายการเสร็จใน 60 วินาที
+`GET http://127.0.0.1:3430/api/health` → 200 `{"status":"ok"}` ภายใน 600 วินาที · `.env.example`: `AI_MODE=mock` · `ENABLE_TEST_API=1` · `TEST_KEY=hw-test-key` · `BUG_MODE=0` · `MOCK_DELAY_MS=200` · `STUDENT_TAG=hw-37a-qc99yz` · service: `web` `db` `nginx` `mock-ai-0` `mock-ai-1` · ล็อก NGINX ที่ `hw/app/logs/nginx_access.log` · ชุด 30 รายการเสร็จใน 60 วินาที
 
 ### 7.2 บัญชีทดสอบ
 
