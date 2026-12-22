@@ -21,3 +21,24 @@
 ```
 
 หมายเหตุ: หลังได้ nonce (2026-12-21) แทน `hw-37a-<nonce6>` ในเอกสารเป็น `hw-37a-qc99yz` ด้วย sed (ไม่ได้แก้เนื้อหาอื่น)
+
+## ระยะ B (2026-12-21 · บัญชี yolo1 · yolo2)
+
+- **B1–B2:** Claude Code session หลักเขียน `plan/blocks.json` จากเอกสารระยะ A แล้วสั่ง `dagplan.py dag sitegate` และ `dagplan.py plan sitegate --accounts yolo1:80,yolo2:80,cyolo1:80,cyolo2:80`
+- **B3:** พรอมต์ของทั้ง 12 บล็อกสร้างจาก `title` · `detail` · `done` ใน `plan/blocks.json` ด้วย `dagplan.py export` · ข้อความเต็มของทุกบล็อกอยู่ในช่อง `prompt` ของ `agent-team/state.json`
+
+## ระยะ D (2026-12-22)
+
+- **D1 · D2 · D4 · D5:** Claude Code session หลัก ทำตามแผนใน `docs/superpowers/plans/2026-12-21-track-a-sitegate.md` Task 8
+- **D3:** บัญชี yolo2 · พรอมต์เต็มอยู่ในช่อง `prompt` ของ `agent-team/state-d3-review.json`
+
+## ระยะ M · C · E (2026-12-22)
+
+Claude Code session หลักสั่งงานบนเครื่องที่เช่าผ่าน SSH ตามแผนเดียวกัน Task 6–9 · ข้อความของผู้ใช้ที่อนุมัติแต่ละขั้น:
+
+```text
+อนุมัติ เช่าเลย
+เก็บหลักฐานที่พิสูจน์ว่าทำจริง
+```
+
+ลำดับคำสั่งของช่วง `load` และ `failover` อยู่ใน `app/ai/run_load_failover.sh`
