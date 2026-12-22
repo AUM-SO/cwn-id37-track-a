@@ -102,7 +102,7 @@ async function main() {
   const re = new RegExp(`^${a.phase}_(\\d{4})\\.jpg$`);
   let seq = Math.max(0, ...fs.readdirSync(a.frames).map((f) => (f.match(re) || [])[1]).filter(Boolean).map(Number));
 
-  const browser = await chromium.launch({ headless: !a.headful });
+  const browser = await chromium.launch({ headless: !a.headful, channel: process.env.PW_CHANNEL || undefined }); // PW_CHANNEL=chrome uses the installed Chrome
   const dashCtx = await browser.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
   const dash = await dashCtx.newPage();
   await dash.goto(a.url, { waitUntil: "domcontentloaded" });
