@@ -1,0 +1,397 @@
+{
+  "slo": {
+    "p95_latency_ms": 500,
+    "error_rate_pct_lt": 1,
+    "percentile": "nearest-rank",
+    "warmup_s": 10,
+    "measure_s": 60
+  },
+  "tag": "hw-37a-qc99yz",
+  "c1": {
+    "capacity": 32,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-22T03:19:10.706Z",
+        "requests": 2986,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 22,
+        "throughput_rps": 49.767,
+        "pass": true,
+        "sent_total": 3534
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-22T03:20:20.958Z",
+        "requests": 5280,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 25,
+        "throughput_rps": 88.0,
+        "pass": true,
+        "sent_total": 6134
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-22T03:21:31.237Z",
+        "requests": 5184,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 50,
+        "throughput_rps": 86.4,
+        "pass": true,
+        "sent_total": 6063
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-22T03:22:41.576Z",
+        "requests": 5195,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 97,
+        "throughput_rps": 86.583,
+        "pass": true,
+        "sent_total": 6048
+      },
+      {
+        "n": 16,
+        "run": 1,
+        "level_start": "2026-12-22T03:23:51.986Z",
+        "requests": 5304,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 191,
+        "throughput_rps": 88.4,
+        "pass": true,
+        "sent_total": 6158
+      },
+      {
+        "n": 32,
+        "run": 1,
+        "level_start": "2026-12-22T03:25:02.499Z",
+        "requests": 5081,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 382,
+        "throughput_rps": 84.683,
+        "pass": true,
+        "sent_total": 5935
+      },
+      {
+        "n": 48,
+        "run": 1,
+        "level_start": "2026-12-22T03:26:13.199Z",
+        "requests": 5110,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 581,
+        "throughput_rps": 85.167,
+        "pass": false,
+        "sent_total": 6017
+      },
+      {
+        "n": 64,
+        "run": 1,
+        "level_start": "2026-12-22T03:27:24.065Z",
+        "requests": 5035,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 827,
+        "throughput_rps": 83.917,
+        "pass": false,
+        "sent_total": 5950
+      }
+    ]
+  },
+  "c2": {
+    "capacity": 64,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-22T03:28:43.690Z",
+        "requests": 2019,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 32,
+        "throughput_rps": 33.65,
+        "pass": true,
+        "sent_total": 2319
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-22T03:29:54.137Z",
+        "requests": 3652,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 36,
+        "throughput_rps": 60.867,
+        "pass": true,
+        "sent_total": 4238
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-22T03:31:04.626Z",
+        "requests": 5765,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 45,
+        "throughput_rps": 96.083,
+        "pass": true,
+        "sent_total": 6752
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-22T03:32:15.119Z",
+        "requests": 8694,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 65,
+        "throughput_rps": 144.9,
+        "pass": true,
+        "sent_total": 10045
+      },
+      {
+        "n": 16,
+        "run": 1,
+        "level_start": "2026-12-22T03:33:25.709Z",
+        "requests": 10524,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 104,
+        "throughput_rps": 175.4,
+        "pass": true,
+        "sent_total": 12187
+      },
+      {
+        "n": 32,
+        "run": 1,
+        "level_start": "2026-12-22T03:34:36.316Z",
+        "requests": 10087,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 370,
+        "throughput_rps": 168.117,
+        "pass": true,
+        "sent_total": 11721
+      },
+      {
+        "n": 48,
+        "run": 1,
+        "level_start": "2026-12-22T03:35:46.957Z",
+        "requests": 12432,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 408,
+        "throughput_rps": 207.2,
+        "pass": true,
+        "sent_total": 14497
+      },
+      {
+        "n": 64,
+        "run": 1,
+        "level_start": "2026-12-22T03:36:57.732Z",
+        "requests": 13504,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 470,
+        "throughput_rps": 225.067,
+        "pass": true,
+        "sent_total": 15778
+      },
+      {
+        "n": 96,
+        "run": 1,
+        "level_start": "2026-12-22T03:38:08.709Z",
+        "requests": 13536,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 599,
+        "throughput_rps": 225.6,
+        "pass": false,
+        "sent_total": 15969
+      },
+      {
+        "n": 128,
+        "run": 1,
+        "level_start": "2026-12-22T03:39:19.723Z",
+        "requests": 14336,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 706,
+        "throughput_rps": 238.933,
+        "pass": false,
+        "sent_total": 16769
+      }
+    ]
+  },
+  "c3": {
+    "capacity": 256,
+    "levels": [
+      {
+        "n": 1,
+        "run": 1,
+        "level_start": "2026-12-22T03:40:45.705Z",
+        "requests": 1793,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 36,
+        "throughput_rps": 29.883,
+        "pass": true,
+        "sent_total": 1854
+      },
+      {
+        "n": 2,
+        "run": 1,
+        "level_start": "2026-12-22T03:41:56.545Z",
+        "requests": 3833,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 35,
+        "throughput_rps": 63.883,
+        "pass": true,
+        "sent_total": 4468
+      },
+      {
+        "n": 4,
+        "run": 1,
+        "level_start": "2026-12-22T03:43:07.424Z",
+        "requests": 7898,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 35,
+        "throughput_rps": 131.633,
+        "pass": true,
+        "sent_total": 9158
+      },
+      {
+        "n": 8,
+        "run": 1,
+        "level_start": "2026-12-22T03:44:21.326Z",
+        "requests": 15995,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 35,
+        "throughput_rps": 266.583,
+        "pass": true,
+        "sent_total": 18604
+      },
+      {
+        "n": 16,
+        "run": 1,
+        "level_start": "2026-12-22T03:45:32.360Z",
+        "requests": 25748,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 42,
+        "throughput_rps": 429.133,
+        "pass": true,
+        "sent_total": 29990
+      },
+      {
+        "n": 32,
+        "run": 1,
+        "level_start": "2026-12-22T03:46:43.558Z",
+        "requests": 31046,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 77,
+        "throughput_rps": 517.433,
+        "pass": true,
+        "sent_total": 36260
+      },
+      {
+        "n": 48,
+        "run": 1,
+        "level_start": "2026-12-22T03:47:54.935Z",
+        "requests": 32997,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 101,
+        "throughput_rps": 549.95,
+        "pass": true,
+        "sent_total": 38518
+      },
+      {
+        "n": 64,
+        "run": 1,
+        "level_start": "2026-12-22T03:49:06.510Z",
+        "requests": 34570,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 119,
+        "throughput_rps": 576.167,
+        "pass": true,
+        "sent_total": 40284
+      },
+      {
+        "n": 96,
+        "run": 1,
+        "level_start": "2026-12-22T03:50:18.263Z",
+        "requests": 36744,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 166,
+        "throughput_rps": 612.4,
+        "pass": true,
+        "sent_total": 42984
+      },
+      {
+        "n": 128,
+        "run": 1,
+        "level_start": "2026-12-22T03:51:30.273Z",
+        "requests": 38530,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 210,
+        "throughput_rps": 642.167,
+        "pass": true,
+        "sent_total": 44961
+      },
+      {
+        "n": 192,
+        "run": 1,
+        "level_start": "2026-12-22T03:52:42.398Z",
+        "requests": 40639,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 303,
+        "throughput_rps": 677.317,
+        "pass": true,
+        "sent_total": 47497
+      },
+      {
+        "n": 256,
+        "run": 1,
+        "level_start": "2026-12-22T03:53:54.872Z",
+        "requests": 41410,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "p95_ms": 453,
+        "throughput_rps": 690.167,
+        "pass": true,
+        "sent_total": 48334
+      }
+    ]
+  },
+  "failover": {
+    "n_users": 128,
+    "run": 1,
+    "errors_0_30": 0,
+    "errors_30_40": 0,
+    "errors_40_90": 0,
+    "requests_0_30": 18601,
+    "requests_30_40": 3447,
+    "requests_40_90": 16764,
+    "pass": true,
+    "n_users_expected": 128
+  }
+}

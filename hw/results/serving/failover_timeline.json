@@ -1,0 +1,49 @@
+{
+  "tag": "hw-37a-qc99yz",
+  "t0_utc": "2026-12-22T03:55:34.345Z",
+  "stop_utc": "2026-12-22T03:56:04.411Z",
+  "restart_utc": "2026-12-22T03:57:25.968Z",
+  "stopped_upstreams": [
+    "127.0.0.1:8201"
+  ],
+  "n_users": 128,
+  "run": 1,
+  "duration_s": 90,
+  "stop_offset_s": 30.066,
+  "windows": {
+    "0_30": {
+      "requests": 18729,
+      "errors": 0
+    },
+    "30_40": {
+      "requests": 3319,
+      "errors": 0
+    },
+    "40_90": {
+      "requests": 16764,
+      "errors": 0
+    }
+  },
+  "nginx_error_log_lines": [
+    "2026/12/22 03:56:04 [error] 19258#19258: *520 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19258#19258: *520 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19258#19258: *587 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19258#19258: *587 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *474 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *474 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *490 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *490 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *575 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *575 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *553 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *553 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19258#19258: *502 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19258#19258: *502 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *584 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *584 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19258#19258: *566 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [error] 19257#19257: *513 upstream prematurely closed connection while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19258#19258: *566 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\"",
+    "2026/12/22 03:56:04 [warn] 19257#19257: *513 upstream server temporarily disabled while reading response header from upstream, client: 127.0.0.1, server: , request: \"POST /v1/detect HTTP/1.1\", upstream: \"http://127.0.0.1:8201/v1/detect\", host: \"127.0.0.1:8080\""
+  ]
+}

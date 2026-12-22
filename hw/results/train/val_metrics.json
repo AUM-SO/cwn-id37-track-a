@@ -1,0 +1,36 @@
+{
+  "tag": "hw-37a-qc99yz",
+  "ts_utc": "2026-12-22T03:12:35.060Z",
+  "source": "val_predictions.jsonl",
+  "baseline": {
+    "n": 114,
+    "n_positive": 37,
+    "errors": 0,
+    "TP": 26,
+    "FP": 5,
+    "FN": 11,
+    "recall_no_hardhat": 0.703,
+    "precision_no_hardhat": 0.839,
+    "f1_no_hardhat": 0.765,
+    "status_agreement": 49.1,
+    "conf_threshold": [
+      0.3
+    ]
+  },
+  "trained": {
+    "n": 114,
+    "n_positive": 37,
+    "errors": 0,
+    "TP": 34,
+    "FP": 2,
+    "FN": 3,
+    "recall_no_hardhat": 0.919,
+    "precision_no_hardhat": 0.944,
+    "f1_no_hardhat": 0.932,
+    "status_agreement": 89.5,
+    "conf_threshold": [
+      0.3
+    ]
+  },
+  "f1_gain": 0.167
+}

@@ -1,0 +1,36 @@
+{
+  "tag": "hw-37a-qc99yz",
+  "base_model": "yolo11s.pt",
+  "train_seconds": 596.8,
+  "best_epoch": 49,
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "f57ef16ba4bdc8f567d11a39aa56c07bcaee47001eb4a1d58d5bd67cdb4dc8ab",
+      "bytes": 19184019
+    },
+    {
+      "name": "baseline.pt",
+      "sha256": "43b48afa1337dd603ff81600dcbea8636c7b0ce58215bc96c71c14d674513565",
+      "bytes": 19206271
+    }
+  ],
+  "epochs": 50,
+  "baseline_epoch": 3,
+  "seed": 3855649255,
+  "image_size": 640,
+  "conf_threshold": 0.3,
+  "classes": 10,
+  "val_best_metrics": {
+    "metrics/precision(B)": 0.9101,
+    "metrics/recall(B)": 0.7559,
+    "metrics/mAP50(B)": 0.8208,
+    "metrics/mAP50-95(B)": 0.5367
+  },
+  "val_f1_no_hardhat_at_threshold": {
+    "trained": 0.932,
+    "baseline": 0.765
+  },
+  "dataset": "construction-site-safety v28 (CC BY 4.0)",
+  "ts_utc": "2026-12-22T03:04:37.100Z"
+}

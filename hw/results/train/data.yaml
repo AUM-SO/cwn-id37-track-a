@@ -1,0 +1,6 @@
+# tag: hw-37a-qc99yz · construction-site-safety v28 · CC BY 4.0 · ไม่มี test (ห้ามใช้ Test Set)
+path: "/root/hw/data/construction-site-safety-28"
+train: "train/images"
+val: "valid/images"
+nc: 10
+names: ["Hardhat", "Mask", "NO-Hardhat", "NO-Mask", "NO-Safety Vest", "Person", "Safety Cone", "Safety Vest", "machinery", "vehicle"]
